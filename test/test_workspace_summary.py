@@ -7,8 +7,8 @@ from pathlib import Path
 
 import pytest
 
-from src.config import reset_workspaces_cache
-from src.shared.catalog import clear_cache, generate_workspace_summary
+from gdal_mcp.config import reset_workspaces_cache
+from gdal_mcp.shared.catalog import clear_cache, generate_workspace_summary
 
 
 @pytest.fixture

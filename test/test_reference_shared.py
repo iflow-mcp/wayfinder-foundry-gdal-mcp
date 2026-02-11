@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from src.shared.reference import (
+from gdal_mcp.shared.reference import (
     Category,
     OpType,
     choose_resampling,

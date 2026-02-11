@@ -18,19 +18,19 @@ def _assert_annotations_evaluated(funcs: Iterable[object]) -> None:
 
 
 def test_resource_annotations_are_eager() -> None:
-    from src.resources.catalog import (
+    from gdal_mcp.resources.catalog import (
         get_workspace_summary,
         list_all,
         list_by_crs,
         list_raster,
         list_vector,
     )
-    from src.resources.metadata.band import get_raster_band_metadata
-    from src.resources.metadata.format_detection import get_format_metadata
-    from src.resources.metadata.raster import get_raster_metadata
-    from src.resources.metadata.statistics import get_raster_statistics
-    from src.resources.metadata.vector import get_vector_metadata
-    from src.resources.reference import (
+    from gdal_mcp.resources.metadata.band import get_raster_band_metadata
+    from gdal_mcp.resources.metadata.format_detection import get_format_metadata
+    from gdal_mcp.resources.metadata.raster import get_raster_metadata
+    from gdal_mcp.resources.metadata.statistics import get_raster_statistics
+    from gdal_mcp.resources.metadata.vector import get_vector_metadata
+    from gdal_mcp.resources.reference import (
         list_common_crs,
         list_compression_methods_resource,
         list_geospatial_terms,
@@ -60,16 +60,16 @@ def test_resource_annotations_are_eager() -> None:
 
 
 def test_tool_annotations_are_eager() -> None:
-    from src.tools.raster.convert import convert as raster_convert
-    from src.tools.raster.info import info as raster_info
-    from src.tools.raster.reproject import reproject as raster_reproject
-    from src.tools.raster.stats import stats as raster_stats
-    from src.tools.vector.buffer import buffer as vector_buffer
-    from src.tools.vector.clip import clip as vector_clip
-    from src.tools.vector.convert import convert as vector_convert
-    from src.tools.vector.info import info as vector_info
-    from src.tools.vector.reproject import reproject as vector_reproject
-    from src.tools.vector.simplify import simplify as vector_simplify
+    from gdal_mcp.tools.raster.convert import convert as raster_convert
+    from gdal_mcp.tools.raster.info import info as raster_info
+    from gdal_mcp.tools.raster.reproject import reproject as raster_reproject
+    from gdal_mcp.tools.raster.stats import stats as raster_stats
+    from gdal_mcp.tools.vector.buffer import buffer as vector_buffer
+    from gdal_mcp.tools.vector.clip import clip as vector_clip
+    from gdal_mcp.tools.vector.convert import convert as vector_convert
+    from gdal_mcp.tools.vector.info import info as vector_info
+    from gdal_mcp.tools.vector.reproject import reproject as vector_reproject
+    from gdal_mcp.tools.vector.simplify import simplify as vector_simplify
 
     _assert_annotations_evaluated(
         [

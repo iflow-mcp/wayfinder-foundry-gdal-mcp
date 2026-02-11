@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 # Project Metadata (PEP 621)
 # ──────────────────────────────
 [project]
-name = "gdal-mcp"
+name = "iflow-mcp_Wayfinder-Foundry-gdal-mcp"
 dynamic = ["version"]
 description = "FastMCP server for Python-native GDAL ops (Rasterio/PyProj/pyogrio|Fiona/Shapely)"
 readme = "README.md"
@@ -46,8 +46,8 @@ dev = [
 ]
 
 [project.scripts]
-# Console entrypoint - CLI exposed as `gdal`
-gdal = "src.__main__:main"
+# Console entrypoint - CLI exposed as `iflow-mcp_Wayfinder-Foundry-gdal-mcp`
+iflow-mcp_Wayfinder-Foundry-gdal-mcp = "src.__main__:main"
 
 [project.urls]
 Homepage = "https://github.com/Wayfinder-Foundry/gdal-mcp"
@@ -61,7 +61,7 @@ source = "vcs"
 
 [tool.hatch.build.targets.wheel]
 # Package the real module under src/, not the src/ dir itself
-packages = ["src"]
+packages = ["gdal_mcp"]
 
 [dependency-groups]
 dev = [

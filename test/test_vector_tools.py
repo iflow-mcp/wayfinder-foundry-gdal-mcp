@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 # Import the core logic function (not the @mcp.tool wrapped version)
-from src.tools.vector.info import _info
+from gdal_mcp.tools.vector.info import _info
 
 
 @pytest.mark.asyncio

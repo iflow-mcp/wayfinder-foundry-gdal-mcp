@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from src.prompts.justification import Alternative, Choice, Justification
+from gdal_mcp.prompts.justification import Alternative, Choice, Justification
 
 
 @pytest.fixture

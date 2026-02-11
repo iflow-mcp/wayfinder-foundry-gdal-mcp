@@ -6,15 +6,15 @@ from pathlib import Path
 
 import pytest
 
-from src.models.raster.convert import Options as ConvertOptions
-from src.models.raster.reproject import Params as ReprojectParams
-from src.models.raster.stats import Params as StatsParams
-from src.tools.raster.convert import _convert
+from gdal_mcp.models.raster.convert import Options as ConvertOptions
+from gdal_mcp.models.raster.reproject import Params as ReprojectParams
+from gdal_mcp.models.raster.stats import Params as StatsParams
+from gdal_mcp.tools.raster.convert import _convert
 
 # Import the core logic functions (not the @mcp.tool wrapped versions)
-from src.tools.raster.info import _info
-from src.tools.raster.reproject import _reproject
-from src.tools.raster.stats import _stats
+from gdal_mcp.tools.raster.info import _info
+from gdal_mcp.tools.raster.reproject import _reproject
+from gdal_mcp.tools.raster.stats import _stats
 
 
 @pytest.mark.asyncio

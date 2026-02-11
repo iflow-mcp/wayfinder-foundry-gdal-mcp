@@ -7,9 +7,9 @@ from pathlib import Path
 
 import pytest
 
-from src.config import reset_workspaces_cache
-from src.resources.catalog.base import collect_entries
-from src.shared.catalog import clear_cache, scan
+from gdal_mcp.config import reset_workspaces_cache
+from gdal_mcp.resources.catalog.base import collect_entries
+from gdal_mcp.shared.catalog import clear_cache, scan
 
 EXPECTED_SERIALIZED_TOTAL = 2
 

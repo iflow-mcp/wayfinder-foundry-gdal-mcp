@@ -11,8 +11,8 @@ import rasterio
 from rasterio.crs import CRS
 from rasterio.transform import from_bounds
 
-from src.config import reset_workspaces_cache
-from src.shared.catalog import clear_cache, filter_by_crs
+from gdal_mcp.config import reset_workspaces_cache
+from gdal_mcp.shared.catalog import clear_cache, filter_by_crs
 
 
 @pytest.fixture

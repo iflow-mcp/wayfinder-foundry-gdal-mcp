@@ -7,8 +7,8 @@ from typing import Any
 import pytest
 from fastmcp.exceptions import ToolError
 
-from src.middleware.reflection_store import get_store
-from src.prompts.justification import Choice, Justification
+from gdal_mcp.middleware.reflection_store import get_store
+from gdal_mcp.prompts.justification import Choice, Justification
 
 
 @pytest.mark.asyncio
@@ -16,14 +16,14 @@ async def test_single_reflection_workflow(tmp_path, monkeypatch):
     """Test complete workflow: block → re-invoke with __reflection → success."""
 
     # Use isolated store for this test
-    from src.middleware.reflection_store import DiskStore
+    from gdal_mcp.middleware.reflection_store import DiskStore
 
     test_store = DiskStore(root=str(tmp_path / "reflections"))
     monkeypatch.setattr("src.middleware.reflection_store._DEFAULT_STORE", test_store)
     monkeypatch.setattr("src.middleware.preflight.get_store", lambda: test_store)
 
     # Mock a simple tool with single reflection requirement
-    from src.middleware.preflight import requires_reflection
+    from gdal_mcp.middleware.preflight import requires_reflection
 
     @requires_reflection(
         {
@@ -99,13 +99,13 @@ async def test_chained_reflection_workflow(tmp_path, monkeypatch):
     """Test workflow for multi-risk operation requiring 2 reflections via re-invocation."""
 
     # Use isolated store for this test
-    from src.middleware.reflection_store import DiskStore
+    from gdal_mcp.middleware.reflection_store import DiskStore
 
     test_store = DiskStore(root=str(tmp_path / "reflections"))
     monkeypatch.setattr("src.middleware.reflection_store._DEFAULT_STORE", test_store)
     monkeypatch.setattr("src.middleware.preflight.get_store", lambda: test_store)
 
-    from src.middleware.preflight import requires_reflection
+    from gdal_mcp.middleware.preflight import requires_reflection
 
     @requires_reflection(
         [
@@ -218,7 +218,7 @@ async def test_chained_reflection_workflow(tmp_path, monkeypatch):
 async def test_cache_hit_workflow(tmp_path):
     """Verify cached justifications allow execution without blocking."""
 
-    from src.middleware.preflight import (
+    from gdal_mcp.middleware.preflight import (
         _hash_prompt_content,
         _normalize_prompt_args,
         _stable_hash,

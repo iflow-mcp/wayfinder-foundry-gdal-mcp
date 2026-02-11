@@ -9,8 +9,8 @@ import pytest
 from fastmcp.exceptions import ToolError
 from fastmcp.server.middleware import MiddlewareContext
 
-from src.config import reset_workspaces_cache
-from src.middleware import PathValidationMiddleware
+from gdal_mcp.config import reset_workspaces_cache
+from gdal_mcp.middleware import PathValidationMiddleware
 
 
 @pytest.fixture

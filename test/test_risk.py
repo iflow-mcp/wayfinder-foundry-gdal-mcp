@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from src.prompts.risk import RiskClass, classify, input_hash
+from gdal_mcp.prompts.risk import RiskClass, classify, input_hash
 
 
 def test_classify_crs_by_tool_name() -> None:

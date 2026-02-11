@@ -3,8 +3,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from src.middleware.reflection_store import DiskStore
-from src.prompts.justification import Alternative, Choice, Justification
+from gdal_mcp.middleware.reflection_store import DiskStore
+from gdal_mcp.prompts.justification import Alternative, Choice, Justification
 
 
 def make_sample_justification() -> Justification:

@@ -9,8 +9,8 @@ import pytest
 import rasterio
 from rasterio.transform import from_origin
 
-from src.app import mcp
-from src.server import mcp as server_mcp
+from gdal_mcp.app import mcp
+from gdal_mcp.server import mcp as server_mcp
 
 
 @pytest.fixture(scope="session")

@@ -5,7 +5,7 @@ from __future__ import annotations
 import asyncio
 import sys
 
-from src.server import mcp
+from gdal_mcp.server import mcp
 
 
 async def validate_server():
